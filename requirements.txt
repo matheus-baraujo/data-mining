@@ -1,0 +1,14 @@
+torch 
+torchvision 
+scikit-learn 
+pandas 
+matplotlib 
+ipywidgets 
+jupyter
+seaborn
+
+nltk 
+spacy
+requests 
+beautifulsoup4
+SentenceTransformer
