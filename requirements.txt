@@ -11,4 +11,4 @@ nltk
 spacy
 requests 
 beautifulsoup4
-SentenceTransformer
+sentence-transformers
